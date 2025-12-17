@@ -1,0 +1,11 @@
+Project: Sales Data Cleaning Pipeline
+– Input: messy e-commerce CSV (raw_data_table.csv)
+– Tools: Python (pandas, numpy), Excel
+– Steps:
+
+Profiled data, identified duplicates, bad IDs, inconsistent dates, category typos, price formatting issues.
+
+Built a Python script to normalize column names, strip spaces, map categories, convert dates, ensure numeric types, handle missing values, and remove invalid rows.
+
+Exported a clean, analysis-ready dataset (clean_sales_table.csv) and verified with Excel.
+– Outcome: dataset ready for loading into MySQL / Power BI with consistent schema and quality checks".
